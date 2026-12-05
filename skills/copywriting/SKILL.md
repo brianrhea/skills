@@ -87,7 +87,12 @@ For anything else, apply the stage table and keep the same rules.
 - Use the customers' vocabulary. If they said "chasing invoices", do not write "accounts receivable automation".
 - Be specific. Prefer a number, a time or a named situation to an adjective.
 - Lead with the reader's situation, and bring the product in second.
-- Give options for the line that matters most: five headlines or subject lines, each built on a different force, and say which force each uses.
+- Give options for the line that matters most: five headlines or subject lines, each built on a different force, and say which force each uses. At least one is a customer's own line, word for word, in quotes, in the first person: "It doesn't even have to be hot out. My armpits are always wet." Look for it in the research before writing the others. It often beats anything the team could write.
+- A customer's line used as a headline speaks as the reader, so it carries no name and is not a testimonial. Use it only if it is a verified quote, and only if it is too ordinary to identify the person who said it. A quote with a name or company beside it is testimony and needs permission.
+- Check every promise by finishing "If you do this, you'll get…". The ending has to be something the reader wants, a reason to choose this over what they do today, and something the product can deliver. "Gets you clean" is true of every soap.
+- Put the promise in the first line, and give every paragraph a first line worth reading on its own. Most people read the headline and stop.
+- Facts, not adjectives. Replace "fast", "powerful" and "loved by teams" with the number, the time or the situation behind them, and say only what that evidence proves. No puns or wordplay: the reader is skimming.
+- Write to one person who is smart and new to this. Answer the question they'd ask next before they ask it.
 - Write one answer per anxiety, and say what the product does about it. If you do not know, write "NEEDS ANSWER" for the user to fill in. Never invent a feature, guarantee, price or statistic.
 - Research quotes are not testimonials. Mark proof and testimony slots "NEEDS ANSWER". Under Assumptions, name the research quote that would make a good testimonial if that customer agreed to it, and say who to ask.
 
@@ -111,6 +116,9 @@ The copy, laid out the way the piece will be read.
 ## Assumptions
 Every claim with no research behind it, and every NEEDS ANSWER.
 
+## Test it
+A: the strongest customer line, in quotes, in the first person. B: the strongest benefit line we wrote. What to measure, and roughly how many visitors or sends before calling it.
+
 ## How this was built
 Reader's stage: <stage>. Structure: <formula or section map, and why>.
 ```
@@ -124,3 +132,6 @@ The draft comes first because it is what the user came for. Method notes go last
 - No line promises something the user has not confirmed the product does.
 - Every customer quote in the source notes passes the evidence skill's quote check. Its folder is next to this one.
 - Read the lead line as the customer. If they would not say it that way, rewrite it.
+- Read only the first line of the piece and of each paragraph. Each one should promise something or give a reason to keep reading.
+- Circle every adjective. Replace it with a fact or cut it.
+- The draft has been edited at least twice, and read aloud once, before you show it. Tell the user to keep a winning line running until a test says it has stopped working, not until they are tired of it.
